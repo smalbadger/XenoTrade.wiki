@@ -8,4 +8,7 @@ This is something that took me weeks to figure out. I was getting some segmentat
 The Dashboard and StockList widgets inherited from QGroupBox and Updatable (now removed). Updatable inherited from QObject so that it could emit signals. When I tried to connect the signals, a segmentation fault came up. The User class inherited from XenoObject (which has no super classes) and Updatable. I could successfully connect the signal for the User class, but the exact same signal in the Dashboard and StockList classes didn't have the 'connect' method or something.
 
 ### The Solution
-Instead of inheriting from multiple Qt classes, consider making/using a template in the src/templates folder. The template should have all of the intended functionality built in already and instructions for how to use it in the comment at the top of the file. These templates should not be inherited from or instantiated, but copied and pasted into another module and expanded upon.
+2 options:
+* remove all Qt related stuff from all but 1 base classes. In the header comment of the base class, give the user instructions on how to incorporate the missing parts into the subclass.
+OR
+* Instead of inheriting from multiple Qt classes, consider making/using a template in the src/templates folder. The template should have all of the intended functionality built in already and instructions for how to use it in the comment at the top of the file. These templates should not be inherited from or instantiated, but copied and pasted into another module and expanded upon.
