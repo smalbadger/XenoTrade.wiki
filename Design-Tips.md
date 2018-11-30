@@ -10,5 +10,7 @@ The Dashboard and StockList widgets inherited from QGroupBox and Updatable (now 
 ### The Solution
 2 options:
 * remove all Qt related stuff from all but 1 base classes. In the header comment of the base class, give the user instructions on how to incorporate the missing parts into the subclass.
+
 OR
+
 * Instead of inheriting from multiple Qt classes, consider making/using a template in the src/templates folder. The template should have all of the intended functionality built in already and instructions for how to use it in the comment at the top of the file. These templates should not be inherited from or instantiated, but copied and pasted into another module and expanded upon.
