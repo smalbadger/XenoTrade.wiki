@@ -1,6 +1,7 @@
+# Design Tips
 This page is meant for you to take notes about good or bad styles in XenoTrade. If you hit a roadblock that you suddenly find a solution to, write about it here. If you have really good advice for designing widgets, write it here. This page is meant to be open for discussion and to increase productivity.
 
-# No Multiple Inheritance With PyQt
+## No Multiple Inheritance With PyQt
 This is something that took me weeks to figure out. I was getting some segmentation faults at really strange times in the update manager.
 
 ### The Problem
