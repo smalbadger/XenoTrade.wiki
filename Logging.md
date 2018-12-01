@@ -1,5 +1,5 @@
 # Logging
-The purpose of this page is to voice some concerns about logging style as well as to introduce some conventions to follow when logging in XenoTrade. If you've looked at log files before, you may have noticed how difficult they can be to follow. They become more difficult to follow as the system becomes more complex and different logging levels are used.
+The purpose of this page is to voice some concerns about logging style as well as to introduce some conventions to follow when logging in XenoTrade.
 
 ## What is Logging
 Logging is a method of writing what is happening in your program. In python, we specify the log file that we want to use, and all logging messages will be written to that file. we can assign a range of levels to a message (i.e. CRITICAL, ERROR, WARNING, INFO, DEBUG, ... etc.). This makes it easy to tell the developer how important messages are. Each of the levels are assigned a numerical value which allows for filtering. If we set the logging level to be INFO, only messages that have the severity of INFO and above will be displayed in the log file. If we set the logging level to INFO, DEBUG messages won't appear. The python logging module allows us to format we want our logging messages to be in.
